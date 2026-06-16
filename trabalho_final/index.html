@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site Pessoal</title>
+    <link rel="stylesheet" href="style_final.css">
+    <link rel="shortcut icon" href="favicons/faviconclark-kent.png" type="image/x-icon">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">Meu Site</div>
+        <ul class="nav-links">
+            <li><a href="#sobre">Sobre Mim</a></li>
+            <li><a href="#conteudo">Conteúdo</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main class="grid-container">
+        
+        <section id="sobre" class="profile-section">
+            <div class="profile-image">
+                <img src="img_card/perfil.jpg" alt="Minha Foto de Perfil">
+            </div>
+            <div class="profile-text">
+                <h2>Olá, bem-vindo(a) ao meu espaço!</h2>
+                <p>Aqui você vai conhecer um pouco mais sobre a minha jornada, meus projetos e o que eu gosto de criar.</p>
+            </div>
+        </section>
+
+        <hr class="separator">
+
+        <section id="conteudo" class="content-section">
+            <h2>Meus Artigos & Conteúdos</h2>
+            <div class="articles-grid">
+                <article class="card">
+                    <h3>Primeiros Passos no Desenvolvimento</h3>
+                    <p>Compartilhando os desafios e aprendizados no início da jornada com tecnologias</p>
+                  
+                </article>
+
+                <article class="card">
+                    <h3>Por que ADS?</h3>
+                    <p>Fiz o curso médio técnico no IFRO - Campus Ariquemes e desenvolvi um gosto pela área de tecnologia.
+                        Trabalhei para duas empresas de Desenvolvimento Web e gosto mais da parte Front - End.
+                    </p>
+                  
+                </article>
+            </div>
+        </section>
+
+        <hr class="separator">
+        <section id="conteudo" class="content-section">
+            <h2><em>Ideias do Kaly</em></h2>
+            <div class="articles-grid">
+                <article class="card">
+                    <h3>Pequenos Passos</h3>
+                    <p>Compartilhando os desafios e aprendizados no início da jornada com tecnologias</p>
+                     <ul >
+                        <li><a href="teste/exemplos/cor03.html">Inicio - Teste de CSS</a></li>
+                        <li><a href="kal/kal_index.html">Misturando CSS Inline</a></li>
+                        <li><a href="https://www.linkedin.com/in/kalellima/">Meu Linkedin</a></li>
+                        <li><a href="https://github.com/khl-el">Meu GitHub</a></li>
+                        <li><a href="../projeto_educativo/index_educativo.html">Projeto Educativo</a></li>
+                    
+                </article>
+
+                
+            </div>
+        </section>
+          <hr class="separator">
+           <section id="conteudo" class="content-section">
+            <h2>Algumas Artes</h2>
+            <div class="articles-grid">
+                <article class="card">
+                    <h3>Cartão de Visita</h3>
+                    <p>Um Pequeno Banner</p>
+                    <img src="img_card/cartao.png" alt="">
+                  
+                </article>
+
+                <article class="card">
+                    <h3>Hobbies</h3>
+                    <p>Músicas; Livros; informática; HQ's.
+                    </p>
+                    <img src="img_card/my desktop.png" alt="">
+                  
+                </article>
+            </div>
+        </section>
+        <section id="conteudo" class="content-section">
+           
+
+                <h2><u>O que vier na minha cabeça.</u></h2>
+                <h3>Livros. 📖</h3>
+            <p><ul>
+            <li>Dezesseis Luas </li>
+            <li>Pedida </li>
+            <li>O Colecionador</li>
+            <li>A Menina Que Roubava Livros</li>
+            <li>Holly</li>
+            <li>O Sol É Para Todos</li>
+            <li>A Garota No Lago</li>
+            <li>Anna O</li>
+        </ul></p>
+
+        </section>
+
+
+        <hr class="separator">
+
+        <section id="contato" class="contact-section">
+            <h2>Entre em Contato</h2>
+            <p>Preencha os campos abaixo para falar comigo!</p>
+            
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nome completo *</label>
+                    <input type="text" id="name" required minlength="3" placeholder="Digite seu nome">
+                </div>
+
+                <div class="form-group">
+                    <label for="age">Idade (Número) *</label>
+                    <input type="number" id="age" required min="1" max="120" placeholder="Sua idade">
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Data de Nascimento *</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Motivo do contato *</label>
+                    <select id="subject" required>
+                        <option value="" disabled selected>Selecione uma opção</option>
+                        <option value="feedback">Dar um feedback</option>
+                        <option value="project">Proposta de projeto</option>
+                        <option value="chat">Apenas bater um papo</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Prefere retorno por onde?</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="contact-preference" value="E-mail" checked> E-mail</label>
+                        <label><input type="radio" name="contact-preference" value="WhatsApp"> WhatsApp</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Mensagem *</label>
+                    <textarea id="message" required minlength="10" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="newsletter">
+                    <label for="newsletter">Quero receber novidades por e-mail.</label>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+            <div id="formFeedback" class="form-feedback hidden"></div>
+        </section>
+    
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 - Kalel de Lima - Aluno de ADS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
